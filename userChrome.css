@@ -1,7 +1,23 @@
 /* Hide the New Tab text */
-#tabs-newtab-button.toolbarbutton-1 .toolbarbutton-text,
-#tabs-newtab-button.toolbarbutton-1 .toolbarbutton-icon + .toolbarbutton-text {
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]) .toolbarbutton-text,
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]) .toolbarbutton-icon + .toolbarbutton-text {
     display: none !important;
+}
+
+/* Paste and Search mode animations */
+#tabs-newtab-button.toolbarbutton-1[zen-paste-and-search] .toolbarbutton-text {
+    animation: zenPasteFade 0.18s ease-out !important;
+}
+@keyframes zenPasteFade {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]) .toolbarbutton-icon {
+    animation: zenIconFade 0.18s ease-out !important;
+}
+@keyframes zenIconFade {
+    from { opacity: 0; }
+    to   { opacity: 1; }
 }
 
 /* Spacing tweaks, thanks to CosmoCreeper: UNNECESSARY PORTIONS AS OF MOD VERSION 1.0.7 ARE COMMENTED OUT */
