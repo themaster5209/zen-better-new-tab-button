@@ -47,8 +47,8 @@
 }
 
 /* Avoids slight shifting upon clicking the button */
-#tabs-newtab-button.toolbarbutton-1,
-#tabs-newtab-button.toolbarbutton-1[open] {
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]),
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search])[open] {
     margin-inline-start: 0 !important;
     margin-inline-end: 0 !important;
     padding-inline-start: var(--toolbarbutton-inner-padding) !important;
@@ -58,10 +58,10 @@
     transform: translateX(0) !important;
 }
 
-#tabs-newtab-button.toolbarbutton-1 .toolbarbutton-badge-stack,
-#tabs-newtab-button.toolbarbutton-1 .toolbarbutton-icon,
-#tabs-newtab-button.toolbarbutton-1:active .toolbarbutton-badge-stack,
-#tabs-newtab-button.toolbarbutton-1:active .toolbarbutton-icon {
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]) .toolbarbutton-badge-stack,
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]) .toolbarbutton-icon,
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]):active .toolbarbutton-badge-stack,
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]):active .toolbarbutton-icon {
     transform: translateX(0) !important;
     margin-inline-start: 0 !important;
     margin-inline-end: 0 !important;
@@ -116,14 +116,14 @@ zen-folder .tab-group-label {
 }
 
 /* Base animation for + icon */
-#tabs-newtab-button.toolbarbutton-1 .toolbarbutton-icon {
+#tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]) .toolbarbutton-icon {
     transition: transform 0.15s ease-in-out !important;
     transform: translateX(0) rotate(0deg) !important;
 }
 
 /* 90º Spin animation for + icon (if checkbox is enabled) */
 @media (-moz-pref("btrnewtab.plusanim")) {
-    #tabs-newtab-button.toolbarbutton-1:active .toolbarbutton-icon {
+    #tabs-newtab-button.toolbarbutton-1:not([zen-paste-and-search]):active .toolbarbutton-icon {
         transform: translateX(0) rotate(90deg) !important;
     }
 }
