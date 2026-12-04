@@ -79,6 +79,9 @@
     margin-inline: 4px !important;
     overflow: hidden !important;
 }
+#tabs-newtab-button.toolbarbutton-1[zen-paste-and-search] {
+    margin-inline: 0 !important;
+}
 
 /* Preference for tabs border radius - exclude Essential tabs */
 .tabbrowser-tab:not(.zen-essentials-container .tabbrowser-tab) .tab-background, .tab-close-button.close-icon, .tab-reset-button.reset-icon {
